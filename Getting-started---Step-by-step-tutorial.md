@@ -20,3 +20,9 @@ When getting started with these nodes, the information on the readme page might 
 1. ***Add custom sentences*** that need to be recognized, using this [syntax](http://voice2json.org/sentences.html).
 
 1. Optionally ***add slots*** via the second tabsheet of the config node (see this [section](https://github.com/johanneskropf/node-red-contrib-voice2json#config-node)).
+
+1. ***Import the demo flow*** via the Node-RED *"Import"* menu:
+
+   ![Import menu](https://user-images.githubusercontent.com/14224149/85931137-696ae200-b8c2-11ea-8d79-60daeb90ddd6.png)
+
+1. ***Start the training*** by injecting the *"train"* command into the Training-node.  After a while this node will be trained to recognize the specified sentences.
