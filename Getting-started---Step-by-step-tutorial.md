@@ -9,7 +9,7 @@ When getting started with these nodes, the information on the readme page might 
 
    Remark: the Debian package will run faster compared to the Docker container.
 
-1. ***Download the profile*** of your preferred [language](http://voice2json.org/#supported-languages) (see this [section](https://github.com/johanneskropf/node-red-contrib-voice2json#language-profile-installation) ) into a sub-directory of your *home* folder.
+1. ***Download the profile*** of your preferred [language](http://voice2json.org/#supported-languages) (see this [section](https://github.com/johanneskropf/node-red-contrib-voice2json#language-profile-installation) ), and extract the downloaded tar.gz file into a sub-directory of your *home* folder.
    
    Remark: For this tutorial, you will need to download the followin profile:
 
