@@ -44,7 +44,7 @@ When getting started with these nodes, the information on the readme page might 
    For example, suppose you have specified the following sentence:
    ```
    [ChangeLightState]
-   turn [the] ( | garage light) {name} (on | off) {state}
+   turn [the] (living room lamp | garage light) {name} (on | off) {state}
    ```
 
    This in fact means:
